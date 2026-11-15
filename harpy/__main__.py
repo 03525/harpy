@@ -38,7 +38,7 @@ def start() -> list[threading.Thread]:
 
     sock.bind((opts.device, PORT))
 
-    db = DB(os.path.join(os.path.expanduser("~"), ".oui.json"))
+    db = DB(os.path.join(os.path.expanduser("~"), "oui.json"))
 
     if opts.db:
         db.dump(headers={"User-Agent": UA})
