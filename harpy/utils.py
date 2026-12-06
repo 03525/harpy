@@ -33,7 +33,7 @@ class DB:
         )
 
         with contextlib.suppress(urllib.error.URLError):
-            with urllib.request.urlopen(request) as response:  # nosec
+            with urllib.request.urlopen(request) as response:
                 reader = csv.reader(io.StringIO(response.read().decode()))
 
                 next(reader)  # Skip the headers
