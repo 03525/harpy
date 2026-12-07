@@ -32,7 +32,7 @@ WAIT_BLOCK = 0.001
 ############
 # Terminal #
 ############
-CLS = "\x1B[H\x1B[2J\x1B[3J"  # https://en.wikipedia.org/wiki/ANSI_escape_code
+CLEAR = "\x1B[H\x1B[2J\x1B[3J"  # https://en.wikipedia.org/wiki/ANSI_escape_code
 LOGO = (
     r"|_  _  _ _   ",
     r"| |(_|| |_)\/",
