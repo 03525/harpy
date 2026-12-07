@@ -8,7 +8,7 @@ import sys
 import threading
 
 from harpy.cli import Namespace, parser
-from harpy.consts import CLS, GGP, LOGO, PORT, USER_AGENT, WAIT_PRINT
+from harpy.consts import CLEAR, GGP, LOGO, PORT, USER_AGENT, WAIT_PRINT
 from harpy.globs import controller, interrupts, sent
 from harpy.handlers import Echo, Is
 from harpy.net import Sender, Sniffer
@@ -63,7 +63,7 @@ def start() -> list[threading.Thread]:
 
     while not controller.wait(WAIT_PRINT):  # Non-blocking wait
         with ignore(signal.SIGINT):
-            print(CLS, *LOGO, *sniffer, opts() + ">\t" + sent.get(), sep="\n")
+            print(CLEAR, *LOGO, *sniffer, opts() + ">\t" + sent.get(), sep="\n")
 
     return threads
 
