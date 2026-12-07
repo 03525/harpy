@@ -8,7 +8,7 @@ import sys
 import threading
 
 from harpy.cli import Namespace, parser
-from harpy.consts import CLS, GGP, LOGO, PORT, UA, WAIT_PRINT
+from harpy.consts import CLS, GGP, LOGO, PORT, USER_AGENT, WAIT_PRINT
 from harpy.globs import controller, interrupts, sent
 from harpy.handlers import Echo, Is
 from harpy.net import Sender, Sniffer
@@ -41,7 +41,11 @@ def start() -> list[threading.Thread]:
     db = DB(os.path.join(os.path.expanduser("~"), "oui.json"))
 
     if opts.db:
-        db.dump(headers={"User-Agent": UA})
+        db.dump(
+            headers={
+                "User-Agent": USER_AGENT,
+            }
+        )
 
     threads = []  # type: list[threading.Thread]
 
