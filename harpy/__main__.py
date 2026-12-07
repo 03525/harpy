@@ -44,7 +44,7 @@ def start() -> list[threading.Thread]:
         db.dump(
             headers={
                 "User-Agent": USER_AGENT,
-            }
+            },
         )
 
     threads = []  # type: list[threading.Thread]
