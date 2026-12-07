@@ -15,7 +15,7 @@ DEFAULT_SLEEP = 1
 # Socket #
 ##########
 GGP = 3  # https://www.iana.org/assignments/protocol-numbers
-PORT = 0  # auto
+PORT = 0
 
 ##########
 # Packet #
@@ -32,7 +32,7 @@ WAIT_BLOCK = 0.001
 ############
 # Terminal #
 ############
-CLS = "\x1b[H\x1b[2J\x1b[3J"  # https://en.wikipedia.org/wiki/ANSI_escape_code
+CLS = "\x1B[H\x1B[2J\x1B[3J"  # https://en.wikipedia.org/wiki/ANSI_escape_code
 LOGO = (
     r"|_  _  _ _   ",
     r"| |(_|| |_)\/",
