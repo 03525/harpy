@@ -1,5 +1,3 @@
-"""Active/passive ARP discovery tool."""
-
 import atexit
 import os
 import signal
