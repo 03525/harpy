@@ -17,7 +17,7 @@ class Namespace(argparse.Namespace):
 
 
 parser = argparse.ArgumentParser(
-    prog=harpy.__name__,
+    prog="harpy",
     formatter_class=argparse.RawTextHelpFormatter,
 )
 
